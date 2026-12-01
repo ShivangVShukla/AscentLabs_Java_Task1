@@ -1,0 +1,18 @@
+Guess the number between 1 and 100!
+Enter your guess: 75
+Too High! Try again.
+Enter your guess: 45
+Too High! Try again.
+Enter your guess: 27
+Too High! Try again.
+Enter your guess: 9
+Too Low! Try again.
+Enter your guess: 18
+Too High! Try again.
+Enter your guess: 13
+Too High! Try again.
+Enter your guess: 11
+Too Low! Try again.
+Enter your guess: 12
+Correct! You guessed the number.
+Total attempts: 8
